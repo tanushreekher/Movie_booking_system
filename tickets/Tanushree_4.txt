@@ -1,0 +1,11 @@
+Movie Ticket Receipt
+----------------------------
+Booking ID: 4
+Customer Name: Tanushree
+Movie Name: 3 Idiots
+Seat Type: Platinum
+Seats Booked: 5
+Total Amount: ₹2000.00
+Booking Date: 2025-11-01 01:35:03
+----------------------------
+Thank you for booking with MovieMania!
